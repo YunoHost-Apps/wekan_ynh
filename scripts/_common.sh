@@ -4,4 +4,4 @@
 # COMMON VARIABLES AND CUSTOM HELPERS
 #=================================================
 
-mongo_version="8.3"
+mongo_version="8.0"
