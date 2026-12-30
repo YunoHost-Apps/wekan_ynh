@@ -5,7 +5,7 @@ name = "Wekan"
 description.en = "Trello-like kanban"
 description.fr = "Kanban similaire à Trello"
 
-version = "14.11~ynh1"
+version = "14.16~ynh1"
 
 maintainers = []
 
@@ -44,10 +44,10 @@ ram.runtime = "50M"
 [resources]
 
         [resources.sources.main]
-        amd64.url = "https://github.com/wekan/wekan/releases/download/v14.11/wekan-14.11-amd64.zip"
-        amd64.sha256 = "1e816b2fedb0430737c20335f95cb68aa960cdb19d269aa0b8751d9b5ae112f5"
-        arm64.url = "https://github.com/wekan/wekan/releases/download/v14.11/wekan-14.11-arm64.zip"
-        arm64.sha256 = "a5790be664ad018514121c0b51d1f7a11ee2190c3f8e77d7be1320e87fdc8a63"
+        amd64.url = "https://github.com/wekan/wekan/releases/download/v14.16/wekan-14.16-amd64.zip"
+        amd64.sha256 = "8bb57aebe1400a939c5efe34420e70fa0c65c25b0847ad6aaf7e1162c62655de"
+        arm64.url = "https://github.com/wekan/wekan/releases/download/v14.16/wekan-14.16-arm64.zip"
+        arm64.sha256 = "f061394da6b5c157b32822c7638faf283c63eefae150aeb37055c38eefcdad96"
 
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.amd64 = "wekan-\\d+\\.\\d+-amd64.zip$"
